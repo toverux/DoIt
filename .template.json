@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/CitiesSkylinesModding/greenfield-mod-template",
-  "templateCommit": "165d431761aa9c395f7da9e39fdc7e3f431ae58f",
+  "templateCommit": "d22ad119e65b4c43e4d793ce28216b906c39dbb9",
   "initialCommit": "cad4cd8462bfb356be4b8204d08fe791e9abd6fd",
   "parts": {
     "sample-slice": false,
