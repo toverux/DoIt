@@ -148,5 +148,6 @@ Ask first before:
 ## Template origin
 
 This mod was made from [Greenfield Mod Template](https://github.com/CitiesSkylinesModding/greenfield-mod-template).
-`.template.json` records the template commit it was made from, the parts it kept, the template names it replaced, and where its skills and rules live; the update skill, run from a clone of the template, reads it.
+`.template.json` records the template commit it was made from, the parts it kept, the template names it replaced, and where its skills and rules live; `/doit-template-update`, run from this mod, reads it to bring in later template changes.
 A part this mod lacks may exist in its initial commit, `initialCommit` there, the template unmodified: `git ls-tree -r --name-only <initialCommit>` lists its files and `git show <initialCommit>:<path>` reads one, under the template names `names` maps to this mod's.
+The update finds where this mod departs from the template by itself: record no departure here.
